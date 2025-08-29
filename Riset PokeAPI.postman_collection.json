@@ -1,0 +1,48 @@
+{
+	"info": {
+		"_postman_id": "f25784e9-f228-41ff-b292-ecf69da69756",
+		"name": "Riset PokeAPI",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48016317",
+		"_collection_link": "https://muharikn98-7329679.postman.co/workspace/arik's-Workspace~7b2f24ba-57aa-4598-80ff-8681266e70d5/collection/48016317-f25784e9-f228-41ff-b292-ecf69da69756?action=share&source=collection_link&creator=48016317"
+	},
+	"item": [
+		{
+			"name": "Get All Pokemon",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://pokeapi.co/api/v2/pokemon",
+					"protocol": "http",
+					"host": [
+						"pokeapi",
+						"co"
+					],
+					"path": [
+						"api",
+						"v2",
+						"pokemon"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Single Pokemon",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get Ability",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
